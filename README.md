@@ -7,13 +7,13 @@ Source for **support.oriz.in**, the help site for every oriz.in and chirag127 pr
 - Help requests are GitHub issues in [chirag127/support](https://github.com/chirag127/support).
 - Hosting: Cloudflare Pages (free tier). `.github/workflows/deploy.yml` deploys `site/` on every push to `main`.
 
-## Deploy (one time, in the Cloudflare dashboard)
+## Deploy
 
-1. Workers & Pages, Create, Pages, Connect to Git, pick `oriz-co/oriz-support`.
-2. Build command: none. Output directory: `site`.
-3. After the first deploy: Custom domains, add `support.oriz.in`. Cloudflare adds the DNS record.
+Automatic. `.github/workflows/deploy.yml` runs `wrangler pages deploy site` on every push to `main` (Cloudflare Pages Direct Upload project `oriz-support`).
 
-Every push to `main` then redeploys.
+- Secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` (repo secrets).
+- Domain: `support.oriz.in`, a proxied CNAME to `oriz-support.pages.dev`.
+- Do not also connect the repo with Cloudflare "Connect to Git", or each push deploys twice.
 
 ## Naming scheme for oriz repos
 
