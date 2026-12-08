@@ -27,3 +27,5 @@ Automatic. `.github/workflows/deploy.yml` runs `wrangler pages deploy site` on e
 | `<tool>`.oriz.in | `oriz-<tool>` |
 
 One repo per subdomain, lowercase, hyphens only.
+
+Owner: anything that can be monetized lives in the [oriz-co](https://github.com/oriz-co) organization. Personal projects stay under chirag127.
