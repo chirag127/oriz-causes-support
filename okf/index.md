@@ -9,5 +9,5 @@ license: MIT
 
 - Decision 2026-12-08: support lives on the subdomain support.oriz.in, hosted free on Cloudflare Pages; DNS for oriz.in is on Cloudflare.
 - Naming: every oriz site repo is `oriz-<subdomain>`; the apex site is `oriz-www`.
-- Owner (2026-12-08): anything that can be monetized lives in the `oriz-co` GitHub organization; personal projects stay under `chirag127`.
+- Owner (2026-12-10, replaces the 2026-12-08 `oriz-co` rule): every repo lives on `chirag127`. This repo moved from `oriz-co/oriz-support` to `chirag127/oriz-support` on 2026-12-10; GitHub redirects the old URL. The `oriz-co` org is a name guard with only a profile README.
 - chirag127/support stays the GitHub help desk (issue forms); this repo is only the website.

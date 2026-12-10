@@ -28,4 +28,4 @@ Automatic. `.github/workflows/deploy.yml` runs `wrangler pages deploy site` on e
 
 One repo per subdomain, lowercase, hyphens only.
 
-Owner: anything that can be monetized lives in the [oriz-co](https://github.com/oriz-co) organization. Personal projects stay under chirag127.
+Owner: every repo lives on [chirag127](https://github.com/chirag127). The `oriz-co` organization only holds a profile README.
