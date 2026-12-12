@@ -1,6 +1,6 @@
 # oriz-support rules
 
-- Static site in `site/`. Use Clear Paper classes only; never hard-code colours or font sizes.
-- Pin Clear Paper by tag. Bump the tag only after its release passes.
-- Every page: skip link, landmarks, one H1, links underlined. Run the Clear Paper audit before pushing.
+- Astro 7 static site in `src/`. Uses `@chirag127/oriz-design` and `@chirag127/oriz-shell` from oriz-kit via `file:` links. Use shared tokens and Tailwind classes; never hard-code colours or font sizes.
+- Look follows oriz-finance: full width, left sidebar, rounded card grid, 18px reading text.
+- Every page: skip link, landmarks, one H1, links underlined. Build with `npm install --legacy-peer-deps && npm run build`.
 - Keep personal details, tokens and private notes out of this public repo.

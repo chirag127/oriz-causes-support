@@ -1,0 +1,18 @@
+---
+import '~/styles/global.css'
+import Base from '@chirag127/oriz-shell/BaseLayout.astro'
+import Footer from '@chirag127/oriz-shell/Footer.astro'
+import Header from '@chirag127/oriz-shell/Header.astro'
+import { NAV, SITE } from '~/lib/site'
+
+interface Props {
+  title?: string
+  description?: string
+}
+const { title = `${SITE.name} | oriz.in`, description = SITE.description } = Astro.props
+---
+<Base title={title} description={description} siteName="Oriz Support" siteUrl={SITE.origin}>
+  <Header slot="header" name="Oriz Support" homeHref="/" section="Support" nav={NAV} allLabel="Support home" />
+  <slot />
+  <Footer slot="footer" name="Oriz Support" blurb={SITE.description} sectionTitle="Support" links={NAV} more={[{ label: 'GitHub help desk', href: 'https://github.com/chirag127/support' }]} credit="Built by Chirag Singhal." />
+</Base>
