@@ -1,6 +1,24 @@
 # oriz-support rules
 
-- Astro 7 static site in `src/`. Uses `@chirag127/oriz-design` and `@chirag127/oriz-shell` from oriz-kit via `file:` links. Use shared tokens and Tailwind classes; never hard-code colours or font sizes.
-- Look follows oriz-finance: full width, left sidebar, rounded card grid, 18px reading text.
-- Every page: skip link, landmarks, one H1, links underlined. Build with `npm install --legacy-peer-deps && npm run build`.
-- Keep personal details, tokens and private notes out of this public repo.
+## Commands
+
+Run in `site`; commands come from `site/package.json`.
+
+- Install: `pnpm install`.
+- dev: `pnpm run dev`.
+- build: `pnpm run build`.
+- test: `pnpm run test`.
+- preview: `pnpm run preview`.
+
+## Ownership
+
+- This scope is `subs/oriz-causes/subs/oriz-causes-support` inside the ORIZ family.
+- Repository knowledge: [okf/index.md](./okf/index.md).
+- Family instructions: [oriz-site AGENTS.md](../../../../AGENTS.md).
+- Workspace standards: [C:/ws/AGENTS.md](../../../../../../../../AGENTS.md).
+- Parent bundle: [okf/index.md](../../okf/index.md).
+- Put implementation details and review lessons in the owning repository bundle. Work in the child first, then update parent Git pointers bottom-up.
+
+## Rules
+
+- Keep credentials out of tracked files. Preserve existing child work. Do not create CLAUDE.md or log.md.
