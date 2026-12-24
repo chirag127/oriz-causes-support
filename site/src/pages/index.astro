@@ -14,9 +14,9 @@ const link = 'underline underline-offset-4 hover:text-foreground'
 ---
 
 <BaseLayout>
-  <div class="flex w-full flex-col px-4 py-6 sm:px-6 lg:flex-row lg:gap-8">
+  <div class="mx-auto flex w-full max-w-6xl flex-col lg:flex-row lg:gap-8">
     <SideNav client:load toc={toc} />
-    <article class="oriz-reading min-w-0 flex-1">
+    <article class="oriz-reading min-w-0 max-w-3xl flex-1">
       <div class="space-y-2">
         <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">How can we help?</h1>
         <p class="text-lg text-muted-foreground">Find answers, report a problem or ask a question about any oriz.in project.</p>
@@ -33,7 +33,7 @@ const link = 'underline underline-offset-4 hover:text-foreground'
           {REQUESTS.map((r) => (
             <li>
               <a href={r.href} class="block h-full rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2">
-                <Card className="h-full transition-colors hover:bg-muted">
+                <Card className="h-full transition-colors hover:bg-muted motion-reduce:transition-none">
                   <CardHeader>
                     <CardTitle className="text-lg">{r.title}</CardTitle>
                     <CardDescription>{r.text}</CardDescription>

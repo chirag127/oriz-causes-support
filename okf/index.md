@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: oriz-support knowledge
 description: Durable notes for support.oriz.in.
-license: "AGPL-3.0-or-later"
+license: "MIT"
 ---
 
 # oriz-support knowledge
